@@ -53,9 +53,12 @@ rolls back. Optional protection must skip on failure instead of blocking the
 main flow or startup. Safeguards copied from the spec are not exempt; when one
 fails this test, list it under Open questions instead of planning it silently.
 
-Use code snippets only when exact syntax or an interface would otherwise be
-ambiguous. Do not copy full implementations into the plan, require artificial
-2–5 minute steps, or add commit steps without commit authorization.
+State shared constraints once. Give exact spec values, the owning file and
+interface, and the test assertion that distinguishes success from failure.
+Later tasks refer to that contract rather than restating it. Leave the body
+to the implementer unless the interface and tests leave an algorithm ambiguous.
+Cut lines like “handle edge cases” or replace them with the case and expected
+result. Do not require artificial 2–5 minute steps or unauthorized commits.
 
 ## Task sizing
 
